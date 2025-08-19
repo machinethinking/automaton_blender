@@ -1,0 +1,27 @@
+
+# The material names here must exactly match the material names in the materials.blend library file
+# Right now a Smart UV Project is assumed. Future versions may have the ability to specify the 
+# preferred kind of projection
+
+Brass old metal MM:
+  - MA-11-CORE-111_MidBracketBackfin
+  - MA-12-BODYMECH-116_HalfGearBushing_HalfGear
+  - MA-12-BODYMECH-101_UpperBackPlate
+  - MA-11-CORE-110_MidBracketMainspringShaft
+  - MA-11-CORE-107_UppeBracketLeftBack
+  - MA-11-CORE-108_UpperBracketLeftShoulder
+  - MA-11-CORE-103_Chestplate
+
+Brass:
+  - MA-12-BODYMECH-105_BellCrankAxleShaft
+  - MA-12-BODYMECH-118_PinionShaft
+  - MA-12-BODYMECH-102_LargeShoulderLeverAxleShaft
+  - MA-12-BODYMECH-104_LargeShoulderLever_Axle
+  - MA-12-BODYMECH-106_BellCrankBushing
+  - MA-12-BODYMECH-104_LargeShoulderLever_Spigot
+
+Old Brass MM:
+  - MA-12-BODYMECH-104_LargeShoulderLever_Body
+  - MA-12-BODYMECH-116_HalfGearBushing_Bushing
+  - MA-12-BODYMECH-114_HorizontalShaft
+  - MA-12-BODYMECH-103_LargeShoulderLeverBushing

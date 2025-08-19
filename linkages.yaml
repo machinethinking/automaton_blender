@@ -1,0 +1,10 @@
+
+# For all linkage types, right now just drivers
+# For drivers, the source is the driven shaft, listening to the target 
+
+drivers:
+  - source: MA-12-BODYMECH-118_PinionShaft
+    target: MA-12-BODYMECH-114_HorizontalShaft
+    axis: x
+    multiplier: -0.2043
+    offset: 0.0

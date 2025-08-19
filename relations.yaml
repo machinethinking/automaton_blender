@@ -1,0 +1,11 @@
+
+MA-12-BODYMECH-114_HorizontalShaft:
+  - MA-12-BODYMECH-116_HalfGearBushing_HalfGear
+  - MA-12-BODYMECH-116_HalfGearBushing_Bushing
+
+ShoulderLever_Empty:
+  - MA-12-BODYMECH-104_LargeShoulderLever_Body
+  - MA-12-BODYMECH-104_LargeShoulderLever_Spigot
+  - MA-12-BODYMECH-103_LargeShoulderLeverBushing 
+  - MA-12-BODYMECH-102_LargeShoulderLeverAxleShaft
+  - MA-12-BODYMECH-104_LargeShoulderLever_Axle

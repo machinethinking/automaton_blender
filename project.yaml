@@ -1,0 +1,10 @@
+
+materials_library: 'F:\PROJECTS\FI Automaton\BLENDER\ASSET LIBRARY\MATERIALS\materials.blend'
+materials_file_name: 'materials.yaml'
+stl_file_path: 'F:\PROJECTS\FI Automaton\FI 3D PRINTS\Full Assembly\Automaton-2025-8-10' 
+linkages_file_name: 'linkages.yaml'
+relations_file_name: 'relations.yaml'
+marker: 'MA'
+environment_file_name: 'environment.yaml'
+render_engine: 'CYCLES'
+render_samples: 300

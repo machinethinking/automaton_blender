@@ -1,0 +1,25 @@
+
+world: 'Empty hall.001'
+world_z_rotation: 45.0  # Rotation in degrees around the Z-axis
+environment_library: 'F:\PROJECTS\FI Automaton\BLENDER\ASSET LIBRARY\MATERIALS\environment.blend'
+
+cameras:
+  - name: "Camera1"
+    location: [-0.002708, -0.385031, 0.026968]
+    target_object: "MA-12-BODYMECH-101_UpperBackPlate"
+    focal_length: 50
+    depth_of_field:
+      enabled: true
+      f_stop: 2.8
+
+  - name: "Camera2"
+    location: [-0.161126,-0.190672,0.059914]
+    target_object: "MA-12-BODYMECH-118_PinionShaft"
+    focal_length: 35
+    depth_of_field:
+      enabled: true
+      f_stop: 8.0
+
+empties:
+  - name: "ShoulderLever_Empty"
+    location: [-0.0509, -0.015995, 0.01484 ]
